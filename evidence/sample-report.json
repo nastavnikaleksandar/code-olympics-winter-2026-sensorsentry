@@ -1,0 +1,1 @@
+{"issue_count": 2, "issues": [{"line": 7, "robust_z": 181.438, "sensor": "temperature", "type": "spike", "value": 48.0}, {"expected_seconds": 1.0, "line": 8, "seconds": 5.0, "sensor": "temperature", "type": "timestamp_gap"}], "sensors": 1, "summary": {"invalid": 0, "missing": 0, "rows": 7, "valid": 7}}
