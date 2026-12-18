@@ -6,6 +6,12 @@ SensorSentry is a small, dependency-free command-line tool for checking CSV sens
 **Implementation:** Python 3.13 standard library only.  
 **Source budget:** 300 nonblank/noncomment implementation lines maximum; tests and documentation are excluded by the official Sprint counter. The project is dependency-free and uses only Python standard library modules.
 
+## Executable build
+
+A ready-to-run Python zipapp is available at [sensorsentry.pyz](https://raw.githubusercontent.com/nastavnikaleksandar/code-olympics-winter-2026-sensorsentry/main/sensorsentry.pyz). It requires Python 3 and no installation step:
+
+    python3 sensorsentry.pyz sample.csv
+
 ## Run
 
     python3 main.py sample.csv
