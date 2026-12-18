@@ -1,0 +1,19 @@
+test_bad_header (test_main.SensorSentryTests.test_bad_header) ... ok
+test_bom_and_quoted_sensor (test_main.SensorSentryTests.test_bom_and_quoted_sensor) ... ok
+test_clean_csv_and_aliases (test_main.SensorSentryTests.test_clean_csv_and_aliases) ... ok
+test_cli_json (test_main.SensorSentryTests.test_cli_json) ... ok
+test_cli_missing_file_exit_two (test_main.SensorSentryTests.test_cli_missing_file_exit_two) ... ok
+test_duplicate_timestamp (test_main.SensorSentryTests.test_duplicate_timestamp) ... ok
+test_empty_file (test_main.SensorSentryTests.test_empty_file) ... ok
+test_flatline_detection (test_main.SensorSentryTests.test_flatline_detection) ... ok
+test_gap_detection (test_main.SensorSentryTests.test_gap_detection) ... ok
+test_malformed_csv (test_main.SensorSentryTests.test_malformed_csv) ... ok
+test_missing_and_invalid (test_main.SensorSentryTests.test_missing_and_invalid) ... ok
+test_nonfinite (test_main.SensorSentryTests.test_nonfinite) ... ok
+test_spike_detection (test_main.SensorSentryTests.test_spike_detection) ... ok
+test_timezone_normalization (test_main.SensorSentryTests.test_timezone_normalization) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.060s
+
+OK
